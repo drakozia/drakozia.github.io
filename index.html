@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!-- Isso diz ao navegador que o arquivo é HTML moderno -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meu primeiro site</title>
+
+  <style>
+    /* CSS: o visual da página. Mude as cores aqui e veja o resultado! */
+    :root {
+      --fundo: #eef2f6;
+      --texto: #14213d;
+      --destaque: #1f6f78;
+    }
+
+    body {
+      margin: 0;
+      padding: 3rem 1.25rem;
+      background: var(--fundo);
+      color: var(--texto);
+      font-family: system-ui, sans-serif;
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 38rem;   /* largura máxima do texto: fácil de ler */
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: 2.6rem;
+      line-height: 1.15;
+      margin: 0 0 1rem;
+    }
+
+    h2 {
+      font-family: Georgia, serif;
+      margin-top: 2.5rem;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+
+    li {
+      margin-bottom: 0.4rem;
+    }
+
+    a {
+      color: var(--destaque);
+      font-weight: 600;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--destaque);
+      outline-offset: 3px;
+    }
+
+    footer {
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- HTML: o conteúdo da página -->
+  <main>
+    <h1>Olá, eu sou Miguel</h1>
+    <p>
+      Este é o meu primeiro site. Estou explorando o mundo da tecnologia
+      e quero aprender a criar páginas e a proteger o que construo.
+    </p>
+
+    <h2>O que me interessa</h2>
+    <ul>
+      <li>Design de sites</li>
+      <li>Cibersegurança</li>
+      <li>Aprender um passo de cada vez</li>
+    </ul>
+
+    <h2>Onde estudar</h2>
+    <p>
+      Um bom lugar para consultar HTML e CSS é o
+      <a href="https://developer.mozilla.org/pt-BR/" target="_blank" rel="noopener">MDN Web Docs</a>.
+    </p>
+
+    <footer>Feito em HTML e CSS.</footer>
+  </main>
+</body>
+</html>
