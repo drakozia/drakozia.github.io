@@ -7,8 +7,11 @@
   <title>Meu primeiro site</title>
 
   <style>
-    /* Fonte Front Lines: o arquivo frontlines.ttf fica na mesma pasta do index.html */
-    @font-face {
+    /* Fonte DM Sans: importada do Google Fonts */
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Nabla&display=swap');
+
+    /* Fonte Front Lines: o arquivo frontlines.ttf fica na mesma pasta do index.html */   
+     @font-face {
       font-family: "Front Lines";
       src: url("frontlines.ttf") format("truetype");
       font-display: swap;
@@ -16,17 +19,17 @@
 
     /* CSS: o visual da página. Mude as cores aqui e veja o resultado! */
     :root {
-      --fundo: #eef2f6;
-      --texto: #14213d;
-      --destaque: #1f6f78;
+      --fundo: #ffffff;
+      --texto: #787957;
+      --destaque: #1f2324;
     }
 
     body {
       margin: 0;
-      padding: 3rem 1.25rem;
+      padding: 5rem 1.25rem;
       background: var(--fundo);
       color: var(--texto);
-      font-family: system-ui, sans-serif;
+      font-family: "DM Sans", system-ui, sans-serif;
       line-height: 1.6;
     }
 
@@ -36,14 +39,15 @@
     }
 
     h1 {
-      font-family: "Front Lines", Georgia, serif;
+      font-family: "Nabla", system-ui, sans-serif;
       font-size: 2.2rem;
       line-height: 1.15;
       margin: 0 0 1rem;
+      text-align: center;
     }
 
     h2 {
-      font-family: Georgia, serif;
+      font-family: "Nabla", system-ui, sans-serif;
       margin-top: 2.5rem;
     }
 
@@ -52,7 +56,7 @@
     }
 
     li {
-      margin-bottom: 0.4rem;
+      margin-bottom: 1.4rem;
     }
 
     a {
@@ -78,15 +82,14 @@
   <main>
     <h1>Olá, eu sou Miguel e sou muito bonito</h1>
     <p>
-      Este é o meu primeiro site. Estou explorando o mundo da tecnologia
-      e quero aprender a criar páginas e a proteger o que construo.
+      Este é o meu primeiro site, ola planeta terra
     </p>
 
     <h2>O que me interessa</h2>
     <ul>
       <li>Design de sites</li>
       <li>Cibersegurança</li>
-      <li>Aprender um passo de cada vez</li>
+      <li>Mulheres </li>
     </ul>
 
     <h2>Onde estudar</h2>
