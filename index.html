@@ -19,9 +19,9 @@
 
     /* CSS: o visual da página. Mude as cores aqui e veja o resultado! */
     :root {
-      --fundo: #ffffff;
+      --fundo: #353333;
       --texto: #787957;
-      --destaque: #1f2324;
+      --destaque: #e7bf0b;
     }
 
     body {
@@ -69,6 +69,14 @@
       outline-offset: 3px;
     }
 
+    /* Imagem: nunca passa da largura da página */
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-top: 2.5rem;
+    }
+
     footer {
       margin-top: 3rem;
       font-size: 0.9rem;
@@ -97,6 +105,9 @@
       Um bom lugar para consultar HTML e CSS é o
       <a href="https://developer.mozilla.org/pt-BR/" target="_blank" rel="noopener">MDN Web Docs</a>.
     </p>
+
+    <!-- Imagem: o arquivo macaco.jpg fica na mesma pasta do index.html -->
+    <img src="macaco.jpg" alt="Macaco de pelo dourado olhando para a câmera">
 
     <footer>Feito em HTML e CSS.</footer>
   </main>
